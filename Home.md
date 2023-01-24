@@ -17,20 +17,20 @@
 - Pefix URL: `^api/`
 
 ## 인증 관련 
-- [x] `POST` 로그인, `login`
-- [x] `DELETE` 로그아웃, `logout`
+- [x] `POST`, 로그인
+- [x] `DELETE`, 로그아웃
 ## 사용자 관련
-- [x] `POST` 사용자 생성하기, `member`
+- [x] `POST`, 사용자 생성하기
 ## 가계부 관련
-- [x] `GET` 가계부 목록조회: `account/book`
-- [x] `POST` 가계부 생성하기: `acoount/book`
-- [x] `GET`  가계부 상세보기: `account/book/:book_id`
-- [ ] `PUT` 가계부 수정하기:  `account/book/:book_id`
-- [ ] `DELETE` 가계부 삭제하기: `account/book/:book_id`
+- [x] `GET`, 가계부 목록조회
+- [x] `POST`, 가계부 생성하기
+- [x] `GET`,  가계부 상세보기
+- [ ] `PUT`, 가계부 수정하기
+- [ ] `DELETE`, 가계부 삭제하기
 ## 가계부 내역 관련 
-- [ ] `GET` 가계부 내역 조회하기: `account/book/:account_book_id/history`
-- [x] `POST` 가계부 내역 생성하기: `account/book/:account_book_id/history`
-- [x] `DELETE` 가계부 내역 삭제하기: `account/book/account_book_id/history/:account_book_history_id`
-- [x] `PUT` 가계부 내역 수정하기: `account/book/:account_book_id/history/:account_book_history_id`
-- [ ] `GET` 가계부 내역 삭제 항목 조회 `account/book/:account_book_id/history/:account_book_history_id/remove`
-- [ ] `PUT` 가계부 내역 복원하기 `account/book/:account_book_id/history/:account_book_history_id/restore`
+- [ ] `GET`, 가계부 내역 조회하기 
+- [x] `POST`, 가계부 내역 생성하기
+- [x] `DELETE`, 가계부 내역 삭제하기
+- [x] `PUT`, 가계부 내역 수정하기
+- [ ] `GET`, 가계부 내역 삭제 항목 조회 
+- [ ] `PUT`, 가계부 내역 복원하기 
