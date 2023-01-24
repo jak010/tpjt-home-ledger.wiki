@@ -1,17 +1,17 @@
-# ACCOUNT BOOK
+# Contents
  - [가계부 목록조회](#가계부_목록조회)
  - [가계부 생성하기](#가계부_생성하기)
  - [가계부 상세보기](#가계부_상세보기)
 
 
-## 가계부 목록조회
+# 가계부 목록조회
  - Method: GET
  - URL: `account/book`
 
-### Request
+## Request
  - None
 
-### Response
+## Response
  - `200`
     ```json
     {
@@ -32,31 +32,31 @@
   - `400`, 멤버 정보를 찾을 수 없음
     
 
-## 가계부 생성하기
+# 가계부 생성하기
  - Method: POST
  - URL: `account/book`
 
-### Request
+## Request
  - name: 가계부 명
     - max_length: 128
  - description: 가계부 설명
     - max_length: 256
 
-### Response
+## Response
  - `201`, 가계부 생성 성공
  - `400`, 멤버 정보를 찾을 수 없음
 
 
-## 가계부 상세보기
+# 가계부 상세보기
  - Method: GET
  - URL: `account/book/:book_id`
  - Path Parmeter
    - book_id: 가계부 기본키(int)
 
-### Request
+## Request
  - None
 
-### Response
+## Response
 - 200
     ```json
     {
