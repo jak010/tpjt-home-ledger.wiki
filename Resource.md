@@ -1,10 +1,4 @@
-# Member Session
-- session_id: 세션 id
-- token: jwt 토큰
-- expire_time: 토큰 만료시간
-- iat_time : 토큰 발급시간
-
-# MEMBER
+# Member
 - id: 사용자 pk
 - email: 사용자 이메일
 - password: 사용자 패스워드
@@ -12,6 +6,12 @@
 - last_login: 마지막 로그인 시간
 - date_of_create : 생성일
 - date_of_update: 수정일
+
+# Member Session
+- session_id: 세션 id
+- token: jwt 토큰
+- expire_time: 토큰 만료시간
+- iat_time : 토큰 발급시간
 
 # AccountBook
 - reference_id: 가계부 pk
