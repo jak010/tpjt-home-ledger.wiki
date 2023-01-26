@@ -7,7 +7,6 @@
     - django project 내부로부터 test를 분리하기 위함    
 - `HTTP POST` 및 `PUT` 요청의 Content-type은 `form-data`
 - `Pycharm Community, 2021.03` 에서 개발되었으며 `src`를 source root로 셋팅 필요
-
 # 인증 관련
  - login API를 통해 얻은 `access_token`을 `request header`에 삽입하여 인증함
     - Key: `access-token`
@@ -34,4 +33,4 @@
 - [x] `DELETE`, 가계부 내역 삭제하기
 - [x] `PUT`, 가계부 내역 수정하기
 - [ ] `GET`, 가계부 내역 삭제 항목 조회 
-- [ ] `PUT`, 가계부 내역 복원하기 
+- [x] `PUT`, 가계부 내역 복원하기 

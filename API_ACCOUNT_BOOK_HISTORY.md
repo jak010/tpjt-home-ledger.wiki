@@ -7,7 +7,7 @@
 
 # 가계부 내역 생성하기
 - Method: `POST`
-- URL: `account/book/:account_book_id/history`
+- URL: `accountbooks/:accountbook_id/history`
 
 ## Request
  - None
@@ -18,7 +18,7 @@
 
 # 가계부 내역 수정하기
 - Method: `PUT`
-- URL: `account/book/:account_book_id/history/:account_book_history_id`
+- URL: `accountbooks/:account_book_id/history/:accountbook_history_id`
 - Path Parmeter
   - account_book_id: 가계부 pk
   - account_book_history_id: 가계부 내역 pk
@@ -33,7 +33,7 @@
 
 # 가계부 내역 삭제하기
 - Method: `DELETE`
-- URL: `account/book/:account_book_id/history/:account_book_history_id`
+- URL: `accountbooks/:accountbook_id/history/:accountbook_history_id`
 - Path Parmeter
   - account_book_id: 가계부 pk
   - account_book_history_id: 가계부 내역 pk

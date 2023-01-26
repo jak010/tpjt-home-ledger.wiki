@@ -6,7 +6,7 @@
 
 # 가계부 목록조회
  - Method: GET
- - URL: `account/book`
+ - URL: `accountbooks`
 
 ## Request
  - None
@@ -34,7 +34,7 @@
 
 # 가계부 생성하기
  - Method: POST
- - URL: `account/book`
+ - URL: `accountbooks`
 
 ## Request
  - name: 가계부 명
@@ -49,7 +49,7 @@
 
 # 가계부 상세보기
  - Method: GET
- - URL: `account/book/:book_id`
+ - URL: `accountbooks/:accountbook_id`
  - Path Parmeter
    - book_id: 가계부 기본키(int)
 
